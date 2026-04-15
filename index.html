@@ -1,0 +1,156 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sporclot | Головна</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <nav>
+        <a href="index.html">Головна</a>
+        <a href="catalog.html">Каталог</a>
+        <a href="about.html">Про нас</a>
+        <a href="contact.html">Контакти</a>
+    </nav>
+    <header>
+        <h1>Sporclot</h1>
+        <p style="font-style: italic; opacity: 0.8; letter-spacing: 2px;">The Art of Movement</p>
+    </header>
+
+<div class="ticker-wrapper">
+    <div class="ticker-content">
+        <span>FREE SHIPPING OVER 1500 UAH • NEW SUMMER COLLECTION • STAY ACTIVE • ESTHETIC MOVEMENT • </span>
+        <span>FREE SHIPPING OVER 1500 UAH • NEW SUMMER COLLECTION • STAY ACTIVE • ESTHETIC MOVEMENT • </span>
+        <span>FREE SHIPPING OVER 1500 UAH • NEW SUMMER COLLECTION • STAY ACTIVE • ESTHETIC MOVEMENT • </span>
+        <span>FREE SHIPPING OVER 1500 UAH • NEW SUMMER COLLECTION • STAY ACTIVE • ESTHETIC MOVEMENT • </span>
+    </div>
+</div>
+
+    <section class="hero">
+        <h2>Досягай більшого разом з нами</h2>
+        <a href="catalog.html" class="btn">Перейти до покупок</a>
+    </section>
+
+    <div class="container">
+        <h2 style="text-align: center; font-style: italic; margin-top: 40px;">Хіти сезону</h2>
+        
+        <div class="carousel-container" style="position: relative; overflow: hidden;">
+            <button class="nav-btn prev" id="prevBtn" style="left: 10px;">❮</button>
+            <button class="nav-btn next" id="nextBtn" style="right: 10px;">❯</button>
+            
+            <div class="carousel-track" id="track" style="display: flex; transition: transform 0.5s ease; gap: 20px;">
+                <div class="card" style="min-width: calc(33.333% - 20px);">
+                    <img src="https://cdn.shopify.com/s/files/1/2185/2813/files/W9918R_0100_b1_s1_a1_m161_335a59ff-73f4-4895-980d-cba1c944e215_750x.jpg?v=1767400362" alt="Топ">
+                    <h3>Фітнес топ</h3>
+                    <p>1550 грн</p>
+                    <a href="#" class="btn">Купити</a>
+                </div>
+                <div class="card" style="min-width: calc(33.333% - 20px);">
+                    <img src="https://cdn.shopify.com/s/files/1/2185/2813/files/A0892U_00_b1_s1_a3_750x.jpg?v=1774548564" alt="Товар">
+                    <h3>Кросівки white</h3>
+                    <p>10499 грн</p>
+                    <a href="#" class="btn">Купити</a>
+                </div>
+                <div class="card" style="min-width: calc(33.333% - 20px);">
+                    <img src="https://cdn.shopify.com/s/files/1/2185/2813/files/W6574R_05818_b1_s1_a1_dSP26_m191_750x.jpg?v=1771232496" alt="Спідниця">
+                    <h3>Тенісна спідниця</h3>
+                    <p>1200 грн</p>
+                    <a href="#" class="btn">Купити</a>
+                </div>
+                <div class="card" style="min-width: calc(33.333% - 20px);">
+                    <img src="https://cdn.shopify.com/s/files/1/2185/2813/files/U5012RG_06661_b1_s1_a1_m91_750x.jpg?v=1768928782" alt="Товар">
+                    <h3>Комплект Bloom</h3>
+                    <p>1850 грн</p>
+                    <a href="#" class="btn">Купити</a>
+                </div>
+            </div>
+        </div>
+
+        <section class="reviews">
+            <h2 style="text-align: center; font-style: italic; margin-top: 60px;">Відгуки нашої спільноти</h2>
+            <div class="grid">
+                <div class="card">
+                    <img src="https://static.pxlecdn.com/photos/748074902/medium/a11377d1387dde0063d9.jpg" alt="Відгук">
+                    <p style="font-style: italic; padding: 10px;">"Неймовірна якість! Тканина дуже приємна до тіла."</p>
+                    <h4 style="color: #769452;">— Анна</h4>
+                </div>
+                <div class="card">
+                    <img src="https://static.pxlecdn.com/photos/738465613/medium/67345f799dd167273834.jpg" alt="Відгук">
+                    <p style="font-style: italic; padding: 10px;">"Ідеальний фасон для занять стрейчінгом."</p>
+                    <h4 style="color: #769452;">— Марія</h4>
+                </div>
+            </div>
+        </section>
+    </div>
+
+    <footer><p>&copy; 2026 Sporclot</p></footer>
+
+    <button id="backToTop" class="back-to-top">↑</button>
+
+    <a href="contact.html" class="floating-contact-btn" title="Зв'язатися з нами">
+    <span class="btn-icon">✉️</span>
+</a>
+
+    <script>
+        const track = document.getElementById('track');
+        const nextBtn = document.getElementById('nextBtn');
+        const prevBtn = document.getElementById('prevBtn');
+        let index = 0;
+
+        function updateCarousel() {
+            const cards = document.querySelectorAll('.carousel-track .card');
+            const cardWidth = cards[0].offsetWidth + 20; 
+            const visibleCards = window.innerWidth > 768 ? 3 : 1;
+            const maxIndex = cards.length - visibleCards;
+
+            if (index > maxIndex) index = maxIndex;
+            if (index < 0) index = 0;
+
+            track.style.transform = `translateX(${-index * cardWidth}px)`;
+        }
+
+        
+        nextBtn.addEventListener('click', () => {
+            const cards = document.querySelectorAll('.carousel-track .card');
+            const visibleCards = window.innerWidth > 768 ? 3 : 1;
+            const maxIndex = cards.length - visibleCards;
+            if (index < maxIndex) {
+                index++;
+                updateCarousel();
+            }
+        });
+
+        
+        prevBtn.addEventListener('click', () => {
+            if (index > 0) {
+                index--;
+                updateCarousel();
+            }
+        });
+
+        window.addEventListener('resize', updateCarousel);
+        window.onload = updateCarousel;
+
+
+    const btn = document.getElementById("backToTop");
+
+    window.onscroll = function() {
+       
+        if (window.scrollY > 200) {
+            btn.style.display = "block";
+        } else {
+            btn.style.display = "none";
+        }
+    };
+
+    btn.onclick = function() {
+        window.scrollTo({
+            top: 0,
+            behavior: "smooth"
+        });
+    };
+</script>
+
+</body>
+</html>

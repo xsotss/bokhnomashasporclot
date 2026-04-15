@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="UTF-8">
+    <title>Sporclot | Аксесуари</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+     <nav>
+        <a href="index.html">Головна</a>
+        <a href="catalog.html">Каталог</a>
+        <a href="about.html">Про нас</a>
+        <a href="contact.html">Контакти</a>
+
+    </nav>
+
+    <header>
+        <h1>Sporclot</h1>
+        <p style="font-style: italic; opacity: 0.8;">The Final Details</p>
+    </header>
+
+    <div class="ticker-wrapper">
+    <div class="ticker-content">
+        <span>FREE SHIPPING OVER 1500 UAH • NEW SUMMER COLLECTION • STAY ACTIVE • ESTHETIC MOVEMENT • </span>
+        <span>FREE SHIPPING OVER 1500 UAH • NEW SUMMER COLLECTION • STAY ACTIVE • ESTHETIC MOVEMENT • </span>
+        <span>FREE SHIPPING OVER 1500 UAH • NEW SUMMER COLLECTION • STAY ACTIVE • ESTHETIC MOVEMENT • </span>
+        <span>FREE SHIPPING OVER 1500 UAH • NEW SUMMER COLLECTION • STAY ACTIVE • ESTHETIC MOVEMENT • </span>
+    </div>
+</div>
+
+    <div class="container">
+        <div class="category-nav">
+    <a href="clothing.html" class="nav-link side">Жіночий одяг</a>
+    <a href="shoes.html" class="nav-link side">Взуття</a>
+    
+    <h2 class="nav-link active">Аксесуари</h2>
+</div>
+        <div class="grid">
+            <div class="card">
+                <img src="https://cdn.shopify.com/s/files/1/2185/2813/files/A0543U_05438_b1_s1_a3_dSP26_750x.jpg?v=1772736675" alt="Кепка">
+                <h3>Кепка Classy</h3>
+                <p>550 грн</p>
+                <a href="#" class="btn">Купити</a>
+            </div>
+            <div class="card">
+                <img src="https://cdn.shopify.com/s/files/1/2185/2813/files/A0480U_01_b1_a_750x.jpg?v=1710803229" alt="Сумка">
+                <h3>Шкарпетки</h3>
+                <p>800 грн</p>
+                <a href="#" class="btn">Купити</a>
+            </div>
+            <div class="card">
+                <img src="https://cdn.shopify.com/s/files/1/2185/2813/files/A0286W_05201_b1_s1_a2_a9d28b15-44be-48c9-b13a-a4fb30fcc804_750x.jpg?v=1706301754" alt="Крабик">
+                <h3>Крабик для волосся</h3>
+                <p>450 грн</p>
+                <a href="#" class="btn">Купити</a>
+            </div>
+        </div>
+    </div>
+
+    <footer><p>&copy; 2026 Sporclot</p></footer>
+
+    <button id="backToTop" class="back-to-top">↑</button>
+
+    <a href="contact.html" class="floating-contact-btn" title="Зв'язатися з нами">
+    <span class="btn-icon">✉️</span>
+</a>
+
+    <script>
+    const btn = document.getElementById("backToTop");
+
+    window.onscroll = function() {
+        
+        if (window.scrollY > 200) {
+            btn.style.display = "block";
+        } else {
+            btn.style.display = "none";
+        }
+    };
+
+    btn.onclick = function() {
+        window.scrollTo({
+            top: 0,
+            behavior: "smooth"
+        });
+    };
+</script>
+
+</body>
+</html>

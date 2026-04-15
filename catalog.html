@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="UTF-8">
+    <title>Sporclot | Каталог</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+     <nav>
+        <a href="index.html">Головна</a>
+        <a href="catalog.html">Каталог</a>
+        <a href="about.html">Про нас</a>
+        <a href="contact.html">Контакти</a>
+
+    </nav>
+
+    <header>
+        <h1>Sporclot</h1>
+    <p style="font-style: italic; opacity: 0.8; letter-spacing: 2px;">The Art of Movement</p>
+</header>
+
+<div class="ticker-wrapper">
+    <div class="ticker-content">
+        <span>FREE SHIPPING OVER 1500 UAH • NEW SUMMER COLLECTION • STAY ACTIVE • ESTHETIC MOVEMENT • </span>
+        <span>FREE SHIPPING OVER 1500 UAH • NEW SUMMER COLLECTION • STAY ACTIVE • ESTHETIC MOVEMENT • </span>
+        <span>FREE SHIPPING OVER 1500 UAH • NEW SUMMER COLLECTION • STAY ACTIVE • ESTHETIC MOVEMENT • </span>
+        <span>FREE SHIPPING OVER 1500 UAH • NEW SUMMER COLLECTION • STAY ACTIVE • ESTHETIC MOVEMENT • </span>
+    </div>
+</div>
+    
+    <div class="container">
+        <h2 style="text-align: center; font-style: italic; margin-top: 40px;">Оберіть категорію</h2>
+        <h2 id="searchResultTitle" style="text-align: center; font-style: italic; margin-top: 20px; color: #769452;"></h2>
+        <div class="grid">
+            <div class="card">
+                <img src="https://static.pxlecdn.com/photos/780724755/medium/1852bc8b751f6300913c.jpg" alt="Одяг">
+                <h3>Одяг</h3>
+                <p>Елегантність у кожному русі</p>
+                <a href="clothing.html" class="btn">Переглянути</a>
+            </div>
+            <div class="card">
+                <img src="https://static.pxlecdn.com/photos/780987436/medium/16668e9279e49c7e0365.jpg" alt="Взуття">
+                <h3>Взуття</h3>
+                <p>Комфорт для ваших досягнень</p>
+                <a href="shoes.html" class="btn">Переглянути</a>
+            </div>
+            <div class="card">
+                <img src="https://static.pxlecdn.com/photos/781044820/medium/5268142cc9a22b86613a.jpg" alt="Аксесуари">
+                <h3>Аксесуари</h3>
+                <p>Деталі, що створюють образ</p>
+                <a href="accessories.html" class="btn">Переглянути</a>
+            </div>
+        </div>
+    </div>
+    <footer><p>&copy; 2026 Sporclot</p></footer>
+<button id="backToTop" class="back-to-top">↑</button>
+
+<a href="contact.html" class="floating-contact-btn" title="Зв'язатися з нами">
+    <span class="btn-icon">✉️</span>
+</a>
+
+<script>
+const modal = document.getElementById("productModal");
+const closeBtn = document.querySelector(".close-btn");
+
+
+function openProduct(name, price, desc, img) {
+    document.getElementById("modalTitle").innerText = name;
+    document.getElementById("modalPrice").innerText = price;
+    document.getElementById("modalDesc").innerText = desc;
+    document.getElementById("mainModalImg").src = img;
+    
+    modal.style.display = "block";
+}
+
+closeBtn.onclick = function() {
+    modal.style.display = "none";
+}
+
+window.onclick = function(event) {
+    if (event.target == modal) {
+        modal.style.display = "none";
+    }
+}
+</script>
+
+</body>
+</html>

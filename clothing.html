@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="UTF-8">
+    <title>Sporclot | Одяг</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+     <nav>
+        <a href="index.html">Головна</a>
+        <a href="catalog.html">Каталог</a>
+        <a href="about.html">Про нас</a>
+        <a href="contact.html">Контакти</a>
+
+    </nav>
+
+    <header>
+        <h1>Sporclot</h1>
+        <p style="font-style: italic; opacity: 0.8;">The Soft Collection</p>
+    </header>
+
+<div class="ticker-wrapper">
+    <div class="ticker-content">
+        <span>FREE SHIPPING OVER 1500 UAH • NEW SUMMER COLLECTION • STAY ACTIVE • ESTHETIC MOVEMENT • </span>
+        <span>FREE SHIPPING OVER 1500 UAH • NEW SUMMER COLLECTION • STAY ACTIVE • ESTHETIC MOVEMENT • </span>
+        <span>FREE SHIPPING OVER 1500 UAH • NEW SUMMER COLLECTION • STAY ACTIVE • ESTHETIC MOVEMENT • </span>
+        <span>FREE SHIPPING OVER 1500 UAH • NEW SUMMER COLLECTION • STAY ACTIVE • ESTHETIC MOVEMENT • </span>
+    </div>
+</div>
+
+    <div class="container">
+        <div class="category-nav">
+            <h2 class="nav-link active">Жіночий одяг</h2>
+    <a href="shoes.html" class="nav-link side">Взуття</a>
+    <a href="accessories.html" class="nav-link side">Аксесуари</a>
+</div>
+        <div class="grid">
+            <div class="card">
+                <img src="https://cdn.shopify.com/s/files/1/2185/2813/files/W51304R_02910_b1_s1_a1_1_m240_750x.jpg?v=1767629975" alt="Комплект">
+                <h3>Комплект класичний</h3>
+                <p>1850 грн</p>
+                <a href="#" class="btn">Купити</a>
+            </div>
+            <div class="card">
+                <img src="https://cdn.shopify.com/s/files/1/2185/2813/files/W5766R_0968_b1_s1_a5_dSP26_m18_6395f081-56fc-4800-86bb-ea02153e321b_750x.jpg?v=1775849342" alt="Легінси">
+                <h3>Легінси</h3>
+                <p>1100 грн</p>
+                <a href="#" class="btn">Купити</a>
+            </div>
+            <div class="card">
+                <img src="https://cdn.shopify.com/s/files/1/2185/2813/files/W6574R_05818_b1_s1_a1_dSP26_m191_750x.jpg?v=1771232496" alt="Спідниця">
+                <h3>Тенісна спідниця</h3>
+                <p>1200 грн</p>
+                <a href="#" class="btn">Купити</a>
+            </div>
+            <div class="card">
+                <img src="https://cdn.shopify.com/s/files/1/2185/2813/files/W3924RG_05594_b1_s1_a2_m177_750x.jpg?v=1755797491" alt="Топ">
+                <h3>Кроп-топ</h3>
+                <p>950 грн</p>
+                <a href="#" class="btn">Купити</a>
+            </div>
+            <div class="card">
+                <img src="https://cdn.shopify.com/s/files/1/2185/2813/files/W1406R_0967_b1_s1_a3_dSP26_m246_750x.jpg?v=1773856248" alt="Топ">
+                <h3>Базовий топ</h3>
+                <p>1450 грн</p>
+                <a href="#" class="btn">Купити</a>
+            </div>
+            <div class="card">
+                <img src="https://cdn.shopify.com/s/files/1/2185/2813/files/W6334R_05818_b1_s1_a4_dSP26_m134_750x.jpg?v=1771360252" alt="шорти">
+                <h3>Спортивні шорти</h3>
+                <p>1200 грн</p>
+                <a href="#" class="btn">Купити</a>
+            </div>
+            <div class="card">
+                <img src="https://cdn.shopify.com/s/files/1/2185/2813/files/W9918R_0100_b1_s1_a1_m161_335a59ff-73f4-4895-980d-cba1c944e215_750x.jpg?v=1767400362" alt="топ">
+                <h3>Спортивний топ</h3>
+                <p>1550 грн</p>
+                <a href="#" class="btn">Купити</a>
+            </div>
+            <div class="card">
+                <img src="https://cdn.shopify.com/s/files/1/2185/2813/files/U5012RG_06661_b1_s1_a1_m91_750x.jpg?v=1768928782" alt="Комплект">
+                <h3>Комплект Bloom</h3>
+                <p>1850 грн</p>
+                <a href="#" class="btn">Купити</a>
+            </div>
+        </div>
+    </div>
+
+    <footer><p>&copy; 2026 Sporclot</p></footer>
+
+    <button id="backToTop" class="back-to-top">↑</button>
+
+    <a href="contact.html" class="floating-contact-btn" title="Зв'язатися з нами">
+    <span class="btn-icon">✉️</span>
+</a>
+
+    <script>
+    const btn = document.getElementById("backToTop");
+
+    window.onscroll = function() {
+       
+        if (window.scrollY > 200) {
+            btn.style.display = "block";
+        } else {
+            btn.style.display = "none";
+        }
+    };
+
+    btn.onclick = function() {
+        window.scrollTo({
+            top: 0,
+            behavior: "smooth"
+        });
+    };
+</script>
+
+</body>
+</html>
